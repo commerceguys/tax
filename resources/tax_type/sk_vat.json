@@ -36,7 +36,24 @@
                 {
                     "id": "sk_vat_reduced_2011",
                     "amount": 0.1,
-                    "start_date": "2011-01-01"
+                    "start_date": "2011-01-01",
+                    "end_date": "2024-12-31"
+                },
+                {
+                    "id": "sk_vat_reduced_2025",
+                    "amount": 0.19,
+                    "start_date": "2025-01-01"
+                }
+            ]
+        },
+        {
+            "id": "sk_vat_super_reduced",
+            "name": "Super Reduced",
+            "amounts": [
+                {
+                    "id": "sk_vat_super_reduced_2023",
+                    "amount": 0.05,
+                    "start_date": "2023-01-01"
                 }
             ]
         }

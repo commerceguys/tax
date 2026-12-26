@@ -18,7 +18,13 @@
         {
           "id": "pt_20_vat_standard_2014",
           "amount": 0.18,
-          "start_date": "2014-01-01"
+          "start_date": "2014-01-01",
+          "end_date": "2021-06-30"
+        },
+        {
+          "id": "pt_20_vat_standard_2021",
+          "amount": 0.16,
+          "start_date": "2021-07-01"
         }
       ]
     },

@@ -36,7 +36,13 @@
                 {
                     "id": "lt_vat_intermediate_2004",
                     "amount": 0.09,
-                    "start_date": "2004-05-01"
+                    "start_date": "2004-05-01",
+                    "end_date": "2025-12-31"
+                },
+                {
+                    "id": "lt_vat_intermediate_2026",
+                    "amount": 0.12,
+                    "start_date": "2026-01-01"
                 }
             ]
         },

@@ -44,6 +44,17 @@
                     "start_date": "1989-01-01"
                 }
             ]
+        },
+        {
+            "id": "it_vat_second_reduced",
+            "name": "Second Reduced",
+            "amounts": [
+                {
+                    "id": "it_vat_second_reduced_2016",
+                    "amount": 0.05,
+                    "start_date": "2016-01-01"
+                }
+            ]
         }
     ]
 }

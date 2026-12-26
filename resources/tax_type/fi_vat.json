@@ -48,7 +48,13 @@
                 {
                     "id": "fi_vat_intermediate_2013",
                     "amount": 0.14,
-                    "start_date": "2013-01-01"
+                    "start_date": "2013-01-01",
+                    "end_date": "2025-12-31"
+                },
+                {
+                    "id": "fi_vat_intermediate_2026",
+                    "amount": 0.135,
+                    "start_date": "2026-01-01"
                 }
             ]
         },
