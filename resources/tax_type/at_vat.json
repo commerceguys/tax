@@ -38,6 +38,17 @@
                     "start_date": "1995-01-01"
                 }
             ]
+        },
+        {
+            "id": "at_vat_super_reduced",
+            "name": "Super Reduced",
+            "amounts": [
+                {
+                    "id": "at_vat_super_reduced_2026",
+                    "amount": 0.049,
+                    "start_date": "2026-07-01"
+                }
+            ]
         }
     ]
 }

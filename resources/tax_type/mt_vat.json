@@ -38,6 +38,17 @@
                     "start_date": "2004-05-01"
                 }
             ]
+        },
+        {
+            "id": "mt_vat_second_intermediate",
+            "name": "Second Intermediate",
+            "amounts": [
+                {
+                    "id": "mt_vat_second_intermediate_2024",
+                    "amount": 0.12,
+                    "start_date": "2024-01-01"
+                }
+            ]
         }
     ]
 }

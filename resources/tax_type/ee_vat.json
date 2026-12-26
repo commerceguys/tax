@@ -57,6 +57,17 @@
                     "start_date": "2025-01-01"
                 }
             ]
+        },
+        {
+            "id": "ee_vat_second_reduced",
+            "name": "Second Reduced",
+            "amounts": [
+                {
+                    "id": "ee_vat_second_reduced_2025",
+                    "amount": 0.09,
+                    "start_date": "2025-01-01"
+                }
+            ]
         }
     ]
 }
